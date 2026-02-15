@@ -5,15 +5,15 @@
 
 ## 📸 Demo
 <p align="center">
-  <img src="https://via.placeholder.com/600x350.png?text=ใส่รูปภาพผลงานตรงนี้" width="600">
+  <img src="https://github.com/user-attachments/assets/f34c0061-f0bf-436a-b1a1-1c7448543d2c" width="600">
 </p>
 
 ---
 
 ## ✨ Key Features
 * Feature 1:สมัครสมาชิกและเข้าสู่ระบบได้
-* Feature 2:เพิ่ม,ลบ,แก้ไขสินค้า
-* Feature 3:ใช้งานง่าย
+* Feature 2:ขายสินค้า,จัดกรสินค้า,จัดการหมวดหมู่,รายงานการขายต่อใบเสร็จ
+* Feature 3:เข้าสู่ระบบในฐานะ admin และ staff
 
 ---
 
