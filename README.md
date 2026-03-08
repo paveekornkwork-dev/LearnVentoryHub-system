@@ -122,7 +122,10 @@ http://localhost/LearnVentoryHub
 Computer Science Student  
 Faculty of Science and Technology  
 Huachiew Chalermprakiet University  
+
+
 ---
 
 ## 📄 License
-This project is created for educational purposes.
+
+This project is created for **educational and portfolio purposes**.
